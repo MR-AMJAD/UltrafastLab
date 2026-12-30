@@ -1,0 +1,1 @@
+{"engine": "dispersion", "description": "40 fs at 800 nm through 20 mm of fused silica", "inputs": {"fwhm_fs": 40, "wavelength_nm": 800, "materials": [["fused silica", 20]]}}

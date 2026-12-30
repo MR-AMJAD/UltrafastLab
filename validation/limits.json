@@ -1,0 +1,17 @@
+{
+ "note": "Written before the recorded run, after development runs of single functions. The recorded run stores the SHA-256 of this file. Errors are relative unless the quantity says otherwise.",
+ "U01": {"time-bandwidth product": 1e-9, "sampled time-bandwidth product": 1e-4, "peak power factor": 1e-9, "why": "closed forms against quadrature; the sampled width is interpolated between spectral samples"},
+ "U02": {"time-bandwidth product": 1e-9, "sampled time-bandwidth product": 1e-4, "peak power factor": 1e-9, "why": "as U01"},
+ "U03": {"width": 1e-5, "power profile (absolute, input peak = 1)": 1e-9, "chirp rate": 1e-6, "why": "cubic interpolation of the half-maximum points; the profile itself is spectrally accurate"},
+ "U04": {"power profile, opposite sign (absolute)": 1e-12, "why": "only rounding"},
+ "U05": {"envelope after equal and opposite phase (absolute)": 1e-12, "why": "only rounding"},
+ "U06": {"energy in time against spectrum": 1e-12, "energy on the wavelength axis": 1e-4, "why": "Parseval holds exactly for the discrete transform; the wavelength axis is integrated with the trapezoid rule"},
+ "U07": {"energy change": 1e-12, "spectrum change": 1e-12, "why": "a pure phase has modulus one"},
+ "U08": {"mean delay": 1e-9, "variance": 1e-9, "third central moment": 1e-8, "power profile (absolute, input peak = 1)": 1e-9, "mirror image for opposite TOD (absolute)": 1e-12, "why": "moments known in closed form"},
+ "U09": {"width at the finest grid": 1e-6, "observed order of the width": 3.0, "power profile at 8 samples per FWHM (absolute)": 1e-9, "why": "cubic interpolation gives fourth order; the discrete transform converges faster than any power"},
+ "U10": {"derivatives against 60-digit differences": 1e-10, "GVD in wavelength form": 1e-10, "published GDD table (units of the last digit)": 1.0, "published TOD table (units of the last digit)": 1.0, "published GVD at 800 nm": 2e-3, "water index (absolute)": 1e-4, "water GVD at 800 nm": 0.05, "IAPWS check values (absolute)": 1e-6, "full index phase (absolute, rad)": 1e-7, "why": "table values are rounded to two digits; the two water formulas have separate data"},
+ "U11": {"shape factor": 1e-9, "sampled shape factor": 1e-9, "excitation after GDD": 1e-9, "scaling with rate at fixed average power": 1e-12, "factor product against direct integration": 1e-6, "why": "closed forms and quadrature"},
+ "U12": {"why": "every invalid input must raise the stated error"},
+ "U13": {"scalar volume factor": 1e-9, "vectorial against scalar at low NA": 5e-3, "unit power through the focal plane": 1e-3, "why": "NA 0.1 with fill 0.3: half angle 0.03 rad, paraxial error below 0.1 percent; the finite depth of the volume leaves out about 0.03 percent for order 3"},
+ "U14": {"why": "a bad grid must be called unreliable; the corrected grid must have a width error below the limit and must not be called unreliable", "corrected setting": 1e-4}
+}

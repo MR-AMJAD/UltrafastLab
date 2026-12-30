@@ -1,0 +1,52 @@
+{
+  "input": {
+    "bandwidth_nm": 23.5558601,
+    "bandwidth_thz": 11.03178,
+    "energy_nj": 1.0,
+    "fwhm_fs": 40.0,
+    "optical_cycles": 14.9896229,
+    "peak_power_kw": 23.485932,
+    "shape": "gaussian",
+    "time_bandwidth_product": 0.4412712,
+    "wavelength_nm": 800.0
+  },
+  "material_data": [
+    {
+      "derivative_range_nm": null,
+      "derivative_status": "no separate range stated",
+      "index_range_nm": [
+        210.0,
+        3710.0
+      ],
+      "index_relative_to": "air",
+      "material": "fused silica",
+      "source": "I. H. Malitson, J. Opt. Soc. Am. 55, 1205 (1965), doi:10.1364/JOSA.55.001205",
+      "status": "copies agree and an independent measurement supports the formula; original paper not viewed",
+      "temperature_c": 20
+    }
+  ],
+  "materials": {
+    "fod_fs4": -228.692409,
+    "gdd_fs2": 723.239966,
+    "tod_fs3": 549.945234
+  },
+  "output": {
+    "bandwidth_nm": 23.5376821,
+    "bandwidth_thz": 11.03193,
+    "energy_nj": 1.0,
+    "fwhm_fs": 64.1145173,
+    "numerical_status": "ok",
+    "peak_power_kw": 14.6512685,
+    "rms_fs": 27.2348887,
+    "rms_status": "converged",
+    "skewness": 0.0252646062,
+    "time_bandwidth_product": 0.707306869
+  },
+  "peak_power_ratio": 0.623831682,
+  "residual": {
+    "fod_fs4": -228.692409,
+    "gdd_fs2": 723.239966,
+    "tod_fs3": 549.945234
+  },
+  "width_ratio": 1.60286293
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UltrafastLab explorer</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;max-width:1120px;margin:1.5em auto;padding:0 1em;color:#191919;background:#fff}
+h1{font-size:1.4em;margin:0}.note{color:#666;font-size:.9em}
+.controls{display:flex;flex-wrap:wrap;gap:1em 2em;align-items:end;margin:1em 0;padding:.8em 1em;background:#f4f6f9;border-radius:8px}
+label{display:block;font-size:.85em;color:#444}select,input{font:inherit;margin-top:.25em}input[type=range]{width:20em;max-width:70vw}
+.facts{display:flex;flex-wrap:wrap;gap:1.6em;margin:.4em 0 1em}.facts div{font-size:.82em;color:#666}.facts b{display:block;font-size:1.35em;color:#191919;font-variant-numeric:tabular-nums}
+.plots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1em}figure{margin:0}figcaption{font-weight:600;font-size:.9em}svg{width:100%;height:auto}
+.key{font-weight:400;color:#666;margin-left:.8em}.key i{display:inline-block;width:12px;height:3px;margin:0 4px 3px 0}
+</style></head><body>
+<h1>Pulse dispersion explorer</h1>
+<p class="note">Simulation with invented pulses, not a measurement. All curves were calculated by the Python package; this page only selects them.</p>
+<div class="controls">
+<label>Example<br><select id="case"></select></label>
+<label>Compensation<br><select id="mode"></select></label>
+<label><span id="len"></span><br><input type="range" id="step" min="0" value="10"></label>
+</div>
+<div class="facts" id="facts" aria-live="polite"></div>
+<div class="plots" id="plots"></div>
+<p class="note" id="data"></p>
+<p class="note">Relative excitation compares equal pulse energy, repetition rate and focus with the transform-limited pulse. It is not a statement about fluorescence yield or about suitable exposure.</p>
+<script>
+const D="@DATA@";
+const $=i=>document.getElementById(i),W=380,H=230,L=48,R=10,T=10,B=36;
+const f=v=>v===0?"0":Math.abs(v)>=1e4?v.toExponential(1):String(+v.toPrecision(3));
+function ticks(a,b){const r=(b-a)/4,m=10**Math.floor(Math.log10(r)),s=[1,2,5,10].map(x=>x*m).find(x=>x>=r)||10*m,o=[];for(let k=Math.ceil(a/s-1e-9);k*s<=b+1e-9*s;k++)o.push(+(k*s).toPrecision(10));return o}
+function plot(title,xl,yl,x,ys,o={}){
+ const all=ys.flatMap(s=>s.y).concat(o.y||[]);let a=x[0],b=x[x.length-1],lo=Math.min(...all),hi=Math.max(...all);if(hi-lo<1e-9){lo-=1;hi+=1}const p=.05*(hi-lo);if(!o.y||lo<0)lo-=p;hi+=p;
+ const X=v=>L+(v-a)/(b-a)*(W-L-R),Y=v=>T+(hi-v)/(hi-lo)*(H-T-B);let g="";
+ for(const t of ticks(a,b))g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${T}" y2="${H-B}" stroke="#e7e7e7"/><text x="${X(t)}" y="${H-B+14}" text-anchor="middle">${f(t)}</text>`;
+ for(const t of ticks(lo,hi))g+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#e7e7e7"/><text x="${L-5}" y="${Y(t)+3}" text-anchor="end">${f(t)}</text>`;
+ for(const s of ys)g+=`<polyline fill="none" stroke="${s.c}" stroke-width="2" ${s.d?'stroke-dasharray="5 4"':""} points="${x.map((v,i)=>X(v).toFixed(1)+","+Y(s.y[i]).toFixed(1)).join(" ")}"/>`;
+ if(o.at!==undefined)for(const s of ys)g+=`<circle cx="${X(x[o.at])}" cy="${Y(s.y[o.at])}" r="4.5" fill="${s.c}" stroke="#fff" stroke-width="2"/>`;
+ const key=ys.length>1?ys.map(s=>`<span class="key"><i style="background:${s.c}"></i>${s.n}</span>`).join(""):"";
+ return `<figure><figcaption>${title}${key}</figcaption><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${title}" font-size="10" fill="#666">${g}<text x="${(L+W-R)/2}" y="${H-4}" text-anchor="middle">${xl}</text><text x="11" y="${(H-B+T)/2}" text-anchor="middle" transform="rotate(-90 11 ${(H-B+T)/2})">${yl}</text></svg></figure>`}
+function show(){
+ const c=D.cases[+$("case").value],m=c.modes[+$("mode").value],i=+$("step").value,blue="#257de0",orange="#f47230",grey="#9aa3ad";
+ $("data").textContent=`Material: ${c.material}, ${c.data}.`;
+ $("len").textContent=`${c.material}: ${c.length[i]} mm`;
+ $("facts").innerHTML=[["pulse width",f(m.fwhm[i])+" fs"],["remaining GDD",f(m.gdd[i])+" fs²"],["remaining TOD",f(m.tod[i])+" fs³"],["two-photon",f(m.p2[i])],["three-photon",f(m.p3[i])]].map(([a,b])=>`<div>${a}<b>${b}</b></div>`).join("");
+ $("plots").innerHTML=plot("Temporal intensity","time (fs)","power / transform limit",c.time,[{n:"now",y:m.power[i],c:blue},{n:"transform limit",y:c.modes[0].power[0],c:grey,d:1}],{y:[0,1]})
+ +plot("Spectrum","wavelength (nm)","energy per nm (max = 1)",c.wavelength,[{y:c.spectrum,c:blue}],{y:[0,1]})+plot("Spectral phase","wavelength (nm)","phase (rad)",c.wavelength,[{y:m.phase[i],c:blue}])
+ +plot("Pulse width",`${c.material} (mm)`,"FWHM (fs)",c.length,[{y:m.fwhm,c:blue}],{at:i,y:[0]})+plot("Relative excitation",`${c.material} (mm)`,"relative to transform limit",c.length,[{n:"two-photon",y:m.p2,c:blue},{n:"three-photon",y:m.p3,c:orange}],{at:i,y:[0,1]})}
+const opt=(e,a)=>e.innerHTML=a.map((t,i)=>`<option value="${i}">${t}</option>`).join("");
+opt($("case"),D.cases.map(c=>c.name));opt($("mode"),D.cases[0].modes.map(m=>m.label));$("step").max=D.cases[0].length.length-1;
+for(const k of["case","mode","step"])$(k).addEventListener("input",show);show();
+</script></body></html>

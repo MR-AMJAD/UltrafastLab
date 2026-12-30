@@ -1,0 +1,22 @@
+{
+  "engine": "excitation",
+  "inputs": {
+    "compensation_gdd_fs2": 0.0,
+    "compensation_tod_fs3": 0.0,
+    "energy_nj": 1.0,
+    "fwhm_fs": 40,
+    "materials": [
+      [
+        "fused silica",
+        60
+      ],
+      [
+        "calcium fluoride",
+        20
+      ]
+    ],
+    "repetition_rate_mhz": 80.0,
+    "shape": "gaussian",
+    "wavelength_nm": 1300
+  }
+}

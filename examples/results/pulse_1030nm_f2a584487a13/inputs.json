@@ -1,0 +1,10 @@
+{
+  "engine": "pulse",
+  "inputs": {
+    "energy_nj": 10,
+    "fwhm_fs": 150,
+    "repetition_rate_mhz": 50,
+    "shape": "sech2",
+    "wavelength_nm": 1030
+  }
+}

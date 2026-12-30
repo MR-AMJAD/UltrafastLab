@@ -1,0 +1,1 @@
+{"engine": "pulse", "description": "sech-squared pulse of 150 fs at 1030 nm", "inputs": {"shape": "sech2", "fwhm_fs": 150, "wavelength_nm": 1030, "energy_nj": 10, "repetition_rate_mhz": 50}}

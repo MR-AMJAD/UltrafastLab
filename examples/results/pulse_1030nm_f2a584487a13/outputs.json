@@ -1,0 +1,13 @@
+{
+  "average_power_mw": 500.0,
+  "bandwidth_nm": 7.42759888,
+  "bandwidth_thz": 2.09888696,
+  "energy_nj": 10.0,
+  "fwhm_fs": 150.0,
+  "optical_cycles": 43.6590958,
+  "peak_power_kw": 58.7582391,
+  "repetition_rate_mhz": 50,
+  "shape": "sech2",
+  "time_bandwidth_product": 0.314833044,
+  "wavelength_nm": 1030.0
+}

@@ -1,0 +1,7 @@
+{
+ "note": "Limits of the reliability benchmark, written before its first run. The reference is the closed form of validation/extended_references.py. A result may be called converged only if its variance and mean delay are right within 1e-6; every larger error must be reported as unresolved.",
+ "largest_error_of_a_converged_result": 1e-6,
+ "spectral_moments_variance": 1e-9,
+ "spectral_moments_mean": 1e-9,
+ "largest_samples": 2097152
+}

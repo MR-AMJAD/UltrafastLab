@@ -1,0 +1,8 @@
+{
+ "note": "Limits of the scope study, written before its first run. 1e-9 for moments on the automatic grid, as in extended_limits.json, now against spectral quadrature instead of closed forms; the rms width has its own row, because its relative error is half that of the variance. A result on a grid chosen by hand may be called converged only if variance and mean delay are right within 1e-6, as in reliability_limits.json. 1e-10 for derivatives of the index formula, as in limits.json: both sides use the same coefficients, so this tests arithmetic and not the material. Water formulas are compared without a limit.",
+ "mean delay (relative to the rms width), automatic grid": 1e-9,
+ "variance, automatic grid": 1e-9,
+ "rms width, automatic grid": 1e-9,
+ "variance and mean delay called converged, chosen grid": 1e-6,
+ "arithmetic of the derivatives, same coefficients": 1e-10
+}

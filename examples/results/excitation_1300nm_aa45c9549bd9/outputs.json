@@ -1,0 +1,65 @@
+{
+  "fwhm_fs": {
+    "after the materials": 41.1090797,
+    "transform limited": 40.0
+  },
+  "material_data": [
+    {
+      "derivative_range_nm": null,
+      "derivative_status": "no separate range stated",
+      "index_range_nm": [
+        210.0,
+        3710.0
+      ],
+      "index_relative_to": "air",
+      "material": "fused silica",
+      "source": "I. H. Malitson, J. Opt. Soc. Am. 55, 1205 (1965), doi:10.1364/JOSA.55.001205",
+      "status": "copies agree and an independent measurement supports the formula; original paper not viewed",
+      "temperature_c": 20
+    },
+    {
+      "derivative_range_nm": null,
+      "derivative_status": "no separate range stated",
+      "index_range_nm": [
+        230.0,
+        9700.0
+      ],
+      "index_relative_to": "air",
+      "material": "calcium fluoride",
+      "source": "I. H. Malitson, Appl. Opt. 2, 1103 (1963), doi:10.1364/AO.2.001103",
+      "status": "confirmed in a critical review; original paper not viewed",
+      "temperature_c": 24
+    }
+  ],
+  "numerical_status": "ok",
+  "order 2": {
+    "energy_factor": 1.0,
+    "held": [
+      "pulse energy",
+      "average power",
+      "repetition rate"
+    ],
+    "numerical_status": "ok",
+    "order": 2,
+    "rate_factor": 1.0,
+    "relative_excitation": 0.980952964,
+    "spatial_factor": 1.0,
+    "spatial_model": "same focus assumed",
+    "temporal_factor": 0.980952964
+  },
+  "order 3": {
+    "energy_factor": 1.0,
+    "held": [
+      "pulse energy",
+      "average power",
+      "repetition rate"
+    ],
+    "numerical_status": "ok",
+    "order": 3,
+    "rate_factor": 1.0,
+    "relative_excitation": 0.959727065,
+    "spatial_factor": 1.0,
+    "spatial_model": "same focus assumed",
+    "temporal_factor": 0.959727065
+  }
+}

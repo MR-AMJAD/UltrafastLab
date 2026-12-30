@@ -1,0 +1,1 @@
+{"engine": "excitation", "description": "40 fs at 1300 nm through 60 mm of fused silica and 20 mm of calcium fluoride", "inputs": {"fwhm_fs": 40, "wavelength_nm": 1300, "materials": [["fused silica", 60], ["calcium fluoride", 20]]}}

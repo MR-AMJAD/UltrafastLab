@@ -1,0 +1,39 @@
+{
+ "form": "n^2 = 1 + sum of B * L^2 / (L^2 - R^2), L = wavelength in um, R = resonance wavelength in um",
+ "materials": {
+  "fused silica": {
+   "B": [0.6961663, 0.4079426, 0.8974794], "resonance_um": [0.0684043, 0.1162414, 9.896161],
+   "valid_nm": [210, 3710], "temperature_c": 20,
+   "source": "I. H. Malitson, J. Opt. Soc. Am. 55, 1205 (1965), doi:10.1364/JOSA.55.001205",
+   "checked": "the same six numbers in two copies: refractiveindex.info database (CC0) and Table I of arXiv:1405.4171. Independent measurement: D. B. Leviton and B. J. Frey, arXiv:0805.0091, agree with this formula, corrected from air to vacuum, generally within 1e-5 of the index up to about 2 um",
+   "index_relative_to": "air",
+   "status": "copies agree and an independent measurement supports the formula; original paper not viewed"
+  },
+  "calcium fluoride": {
+   "B": [0.5675888, 0.4710914, 3.8484723], "resonance_um": [0.050263605, 0.1003909, 34.649040],
+   "valid_nm": [230, 9700], "temperature_c": 24,
+   "source": "I. H. Malitson, Appl. Opt. 2, 1103 (1963), doi:10.1364/AO.2.001103",
+   "checked": "the same six numbers, range and temperature (297 K) in the review of H. H. Li, J. Phys. Chem. Ref. Data 9, 161 (1980), doi:10.1063/1.555616, which was read, and in the refractiveindex.info database (CC0)",
+   "index_relative_to": "air",
+   "status": "confirmed in a critical review; original paper not viewed"
+  },
+  "water": {
+   "B": [0.5684027565, 0.1726177391, 0.02086189578, 0.1130748688],
+   "resonance_squared_um2": [0.005101829712, 0.01821153936, 0.02620722293, 10.69792721],
+   "valid_nm": [182, 1129], "temperature_c": 20,
+   "dispersion_nm": [450, 800],
+   "source": "M. Daimon and A. Masumura, Appl. Opt. 46, 3811 (2007), doi:10.1364/AO.46.003811, distilled water; the set listed for 20.0 C",
+   "checked": "the same eight numbers in the refractiveindex.info database (CC0) and in the source code of PyXOpto, which may share an origin. The abstract confirms method, absolute index and 182 to 1129 nm, but names measurements at 19, 21.5 and 24 C, not 20 C. The listed 20 C set equals the parabola in temperature through the other three listed sets within 7e-10 of the index (400 to 1100 nm), so it was derived and not measured at 20 C. The index agrees with the separate IAPWS formulation R9-97 within 7.4e-5 (400 to 1100 nm); GVD agrees with it within 3 % from 450 to 800 nm only. IAPWS states an index uncertainty of 1.5e-5 from 400 to 700 nm but 1e-3 from 700 to 1100 nm. A formula fitted to other measurements (Kedenburg 2012, 500 to 1600 nm) gives a GVD that is 11 % higher at 500 nm and 21 % higher at 800 nm",
+   "index_relative_to": "vacuum",
+   "status": "provisional: index cross-checked against another formulation; the 20 C set is an interpolation between measured temperatures; GVD supported by one of two other formulas from 450 to 800 nm, by none beyond; original paper not viewed"
+  }
+ },
+ "pending": {
+  "sapphire": "removed from the default materials: the coefficients in circulation cite a 1972 meeting abstract and a 1986 handbook chapter that could not be examined, so source, wavelength range and crystal axis are not verified",
+  "sapphire o": "removed from the default materials: the coefficients in circulation cite a 1972 meeting abstract and a 1986 handbook chapter that could not be examined, so source, wavelength range and crystal axis are not verified",
+  "sapphire e": "removed from the default materials: the coefficients in circulation cite a 1972 meeting abstract and a 1986 handbook chapter that could not be examined, so source, wavelength range and crystal axis are not verified",
+  "BK7": "coefficients found only in manufacturer documents; not included until source and permission are settled",
+  "SF10": "coefficients found only in manufacturer documents; not included until source and permission are settled",
+  "air": "needs pressure, temperature and humidity; no verified set was selected"
+ }
+}

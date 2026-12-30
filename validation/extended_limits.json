@@ -1,0 +1,10 @@
+{
+ "note": "Limits of the extended benchmark. Written before its first run. Reasons: spectrally accurate sums allow 1e-9 as in limits.json; 1e-10 for derivatives and quadrature of smooth functions; 1e-12 where only rounding remains.",
+ "mean delay (relative to the rms width)": 1e-9,
+ "variance": 1e-9,
+ "profile against the Airy function (absolute, input peak = 1)": 1e-9,
+ "excitation integral after third-order dispersion": 1e-9,
+ "difference of group delays against integrated GDD": 1e-9,
+ "one slab against ten slices (absolute, relative to the peak amplitude)": 1e-12,
+ "order of two materials (absolute, relative to the peak amplitude)": 1e-12
+}

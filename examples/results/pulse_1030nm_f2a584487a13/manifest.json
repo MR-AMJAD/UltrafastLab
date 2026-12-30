@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "pulse",
+  "engine_source_sha256": "17696a81f1a7486c35d0754c7a699ea258e6da9f590ecc9966ef237ed0f9712c",
+  "files": {
+    "inputs.json": "53d4d239900ad3a25eaed531e692d901fc6f6b4cb71df9c8e118c6225d15efc0",
+    "outputs.json": "f18ced18895fdc3021107fdb3299c77c4728ded60fb94d185e0825cca5092bba"
+  },
+  "inputs_digest": "74b310e8feb59c62fa249932008b2ffb977f7665babe4599a55a1ca36c8b11bd",
+  "origin": "public-core",
+  "outputs_digest": "6e9a2d43320ecc1bb61acecdf73a30700ee7b604a07e20a0836ee0cbd8b972f0",
+  "package": "ultrafastlab",
+  "package_version": "0.1.1rc4",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

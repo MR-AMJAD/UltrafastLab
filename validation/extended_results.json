@@ -1,0 +1,303 @@
+{
+ "python": "3.12.4",
+ "numpy": "2.5.5",
+ "package": "0.1.1rc4",
+ "limits_sha256": "07eef3524d4ab4432c93d620ab2101348ea001b68bb10f8762548dd78d220f47",
+ "skipped": [],
+ "rows": [
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "gaussian, GDD 900, TOD 0, FOD 0, GD 0",
+   "error": 5.644633431450994e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "gaussian, GDD 900, TOD 0, FOD 0, GD 0",
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "gaussian, GDD 0, TOD 0, FOD 2e+06, GD 0",
+   "error": 4.7946580682112976e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "gaussian, GDD 0, TOD 0, FOD 2e+06, GD 0",
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "gaussian, GDD -700, TOD 30000, FOD 0, GD 0",
+   "error": 5.4795817759014595e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "gaussian, GDD -700, TOD 30000, FOD 0, GD 0",
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "gaussian, GDD 600, TOD -20000, FOD 1.5e+06, GD 0",
+   "error": 1.9683810475702234e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "gaussian, GDD 600, TOD -20000, FOD 1.5e+06, GD 0",
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "gaussian, GDD 0, TOD 20000, FOD 0, GD 60",
+   "error": 2.0354819340173997e-15,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "gaussian, GDD 0, TOD 20000, FOD 0, GD 60",
+   "error": 4.440892098500626e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, GDD 900, TOD 0, FOD 0, GD 0",
+   "error": 1.7309312991116183e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, GDD 900, TOD 0, FOD 0, GD 0",
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, GDD 0, TOD 0, FOD 2e+06, GD 0",
+   "error": 8.813512336104459e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, GDD 0, TOD 0, FOD 2e+06, GD 0",
+   "error": 1.1102230246251565e-15,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, GDD -700, TOD 30000, FOD 0, GD 0",
+   "error": 1.100364797024144e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, GDD -700, TOD 30000, FOD 0, GD 0",
+   "error": 0.0,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, GDD 600, TOD -20000, FOD 1.5e+06, GD 0",
+   "error": 3.97758387481902e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, GDD 600, TOD -20000, FOD 1.5e+06, GD 0",
+   "error": 4.440892098500626e-16,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, GDD 0, TOD 20000, FOD 0, GD 60",
+   "error": 0.0,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, GDD 0, TOD 20000, FOD 0, GD 60",
+   "error": 5.88418203051333e-15,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "mean delay (relative to the rms width)",
+   "case": "sech2, FOD 2e+06, window 16 times longer",
+   "error": 8.813512336104459e-17,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "variance",
+   "case": "sech2, FOD 2e+06, window 16 times longer",
+   "error": 1.1102230246251565e-15,
+   "status": "ok",
+   "id": "W01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "profile against the Airy function (absolute, input peak = 1)",
+   "case": "GDD 0, TOD 60000",
+   "error": 2.220446049250313e-16,
+   "points": 87,
+   "status": "ok",
+   "id": "W02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "profile against the Airy function (absolute, input peak = 1)",
+   "case": "GDD 500, TOD 40000",
+   "error": 3.3306690738754696e-16,
+   "points": 71,
+   "status": "ok",
+   "id": "W02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "profile against the Airy function (absolute, input peak = 1)",
+   "case": "GDD -900, TOD -30000",
+   "error": 1.1102230246251565e-16,
+   "points": 65,
+   "status": "ok",
+   "id": "W02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "excitation integral after third-order dispersion",
+   "case": "order 2",
+   "error": 9.015010959956271e-14,
+   "status": "ok",
+   "id": "W03",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "excitation integral after third-order dispersion",
+   "case": "order 3",
+   "error": 9.08162434143378e-14,
+   "status": "ok",
+   "id": "W03",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "difference of group delays against integrated GDD",
+   "case": "fused silica, 700 against 1500 nm",
+   "error": 0.0,
+   "id": "W04",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "difference of group delays against integrated GDD",
+   "case": "calcium fluoride, 700 against 1500 nm",
+   "error": 7.327471962526033e-15,
+   "id": "W04",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "difference of group delays against integrated GDD",
+   "case": "sapphire o, 700 against 1500 nm",
+   "error": 8.659739592076221e-15,
+   "id": "W04",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "difference of group delays against integrated GDD",
+   "case": "water, 600 against 1000 nm",
+   "error": 8.326672684688674e-15,
+   "id": "W04",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "one slab against ten slices (absolute, relative to the peak amplitude)",
+   "case": "40 mm fused silica",
+   "error": 2.345015969474622e-16,
+   "id": "W05",
+   "limit": 1e-12,
+   "passed": true
+  },
+  {
+   "quantity": "order of two materials (absolute, relative to the peak amplitude)",
+   "case": "fused silica and sapphire",
+   "error": 1.6710809874124965e-16,
+   "id": "W05",
+   "limit": 1e-12,
+   "passed": true
+  }
+ ]
+}

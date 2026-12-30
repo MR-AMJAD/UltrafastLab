@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrafastlab"
+version = "0.1.1rc4"
+description = "Ultrashort pulses, passive material dispersion and relative multiphoton excitation"
+readme = "PYPI.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "MR-AMJAD" }]
+maintainers = [{ name = "MR-AMJAD" }]
+keywords = ["optics", "femtosecond", "dispersion", "pulse-propagation", "multiphoton"]
+dependencies = ["numpy>=1.24", "opticalagent-core>=0.9,<0.10"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+excitation = ["threephotonsim>=0.9.1,<0.10"]
+figures = ["matplotlib>=3.7"]
+
+[project.scripts]
+ultrafastlab = "ultrafastlab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MR-AMJAD/UltrafastLab"
+Source = "https://github.com/MR-AMJAD/UltrafastLab"
+Issues = "https://github.com/MR-AMJAD/UltrafastLab/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ultrafastlab = ["data/*", "reference/*.json"]
