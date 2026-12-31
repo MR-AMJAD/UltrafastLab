@@ -1,6 +1,6 @@
 # Extended validation
 
-Recorded run of `python -m validation.extended validation/extended_results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1rc4.
+Recorded run of `python -m validation.extended validation/extended_results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1.
 
 **33 of 33 limits met.** Comparison of calculations; nothing was measured. Package and benchmark have the same author.
 
@@ -70,7 +70,7 @@ The first run is kept in `validation/history/reliability_first_run.json`.
 
 ## Scope study
 
-Recorded run of `python -m validation.scope validation/scope_results.json`, package 0.1.1rc4. **126 of 126 limits met**; the limits were written before the first run
+Recorded run of `python -m validation.scope validation/scope_results.json`, package 0.1.1. **126 of 126 limits met**; the limits were written before the first run
 (SHA-256 `a58470822089b268...`). References: `validation/scope_references.py`, without the package and without a Fourier transform.
 
 **Signs of high orders.** Gaussian and sech-squared pulses with GDD, third and fourth order of both signs, and a phase of fifth order given as samples, against quadrature over the spectrum. Variance and rms width are

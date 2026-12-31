@@ -5,7 +5,7 @@ title: "UltrafastLab"
 abstract: "Ultrashort pulses, passive material dispersion and relative multiphoton excitation."
 authors:
   - name: "MR-AMJAD"
-version: "0.1.1rc4"
+version: "0.1.1"
 license: MIT
 repository-code: "https://github.com/MR-AMJAD/UltrafastLab"
 keywords:

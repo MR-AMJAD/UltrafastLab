@@ -10,7 +10,7 @@
   "origin": "public-core",
   "outputs_digest": "6e9a2d43320ecc1bb61acecdf73a30700ee7b604a07e20a0836ee0cbd8b972f0",
   "package": "ultrafastlab",
-  "package_version": "0.1.1rc4",
+  "package_version": "0.1.1",
   "platform": "Windows",
   "python": "3.12.4",
   "schema": "opticalagent.run/1"

@@ -2,7 +2,7 @@
 
 **Predict what glass does to a femtosecond pulse, and what that costs in two- and three-photon excitation.**
 
-Version 0.1.1rc4 · MIT licence · Python 3.10 or newer · simulation only, no measured data
+Version 0.1.1 · MIT licence · Python 3.10 or newer · simulation only, no measured data
 
 ![A 30 fs pulse spreads in fused silica, and the two- and three-photon excitation that is left](https://raw.githubusercontent.com/MR-AMJAD/UltrafastLab/main/docs/images/hero.png)
 
@@ -71,6 +71,8 @@ The [tutorial](https://github.com/MR-AMJAD/UltrafastLab/blob/main/docs/TUTORIAL.
 *Three examples at 800, 1030 and 1300 nm. The page shows curves calculated by the package and works offline.*
 
 ## Materials
+
+The tabulated ranges for fused silica and calcium fluoride apply to the refractive index. Separate accuracy ranges for derivatives have not been established. Check dispersion against independent data at your working wavelength, especially near the limits of a formula.
 
 | material | valid range | source |
 |---|---|---|
@@ -169,7 +171,7 @@ Versions and licences: [DEPENDENCIES.md](https://github.com/MR-AMJAD/UltrafastLa
 
 ## Status
 
-Version 0.1.1rc4 was tested on Windows 11 with Python 3.12 and 3.13. Windows is the supported platform. Linux, macOS, Python 3.10 and 3.11 are untested; the workflow in `.github/workflows` is prepared for Ubuntu and Windows but has not run yet. The interface can still change before version 1.0.
+Windows is the supported platform. The test matrix covers Python 3.10–3.13 on Windows, Ubuntu and macOS. The API may change before 1.0.
 
 ## The seven repositories
 

@@ -1,5 +1,5 @@
 """Ultrashort pulses, passive dispersion and relative multiphoton excitation (simulation)."""
-__version__ = "0.1.1rc4"
+__version__ = "0.1.1"
 
 from .checks import SamplingError, SamplingWarning
 from .convergence import refine

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+* First public package release. Optical calculations are unchanged from 0.1.1rc4. Validation records and examples have been regenerated for 0.1.1.
+
 ## 0.1.1rc4 (candidate, not published)
 
 * No change of any calculation. The recorded studies were run again with the same limits.
